@@ -1,0 +1,22 @@
+# Attention Mapper — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# Core ML
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Encryption
+cryptography>=41.0.0
+
+# Interaction tracking
+pynput>=1.7.6
+psutil>=5.9.0
+
+# Windows detection (install only what matches your OS):
+# Windows:  pygetwindow (optional, ctypes works natively)
+# macOS:    pyobjc-framework-Cocoa (for AppKit)
+# Linux:    python-xlib OR ensure xdotool is installed via apt
+
+# Optional: for richer process info
+pygetwindow>=0.0.9;platform_system=="Windows"
